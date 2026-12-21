@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "targethealth",
+	"version": "${version}",
+	"name": "Target Health",
+	"description": "Shows the health of the player you are aiming at, right under your crosshair. The heart turns yellow when they have absorption.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/targethealth/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.targethealth.TargetHealthClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
